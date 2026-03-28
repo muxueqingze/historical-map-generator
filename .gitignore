@@ -1,0 +1,14 @@
+# Dependencies
+geopandas/
+matplotlib/
+numpy/
+Pillow/
+pyproj/
+shapely/
+
+# Data (download separately)
+data/
+
+# Output
+*.tmp.png
+output/
